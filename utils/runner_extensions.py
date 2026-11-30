@@ -1,4 +1,4 @@
-"""V3 integration helpers and explicit, fail-closed protocol compatibility checks."""
+
 from pathlib import Path
 import json
 import hashlib
