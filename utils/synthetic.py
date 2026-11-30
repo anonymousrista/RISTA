@@ -1,9 +1,4 @@
-"""Controlled input-only stress tests. Never call these genuine temporal OOD.
 
-Synthetic intervention changes historical PREFIX items, never the held-out target.
-The coherent variant is embedding-neighborhood perturbation (a diagnostic, not
-proof of naturally evolving user interests). Deterministic per event and seed.
-"""
 import hashlib
 import torch
 import torch.nn.functional as F
