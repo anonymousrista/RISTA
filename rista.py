@@ -1,10 +1,4 @@
-"""RISTA v2: fast, stateless, leakage-safe test-time representation adaptation.
-
-We update temporary per-row state residuals, not pretrained network weights.
-The adaptation task predicts the last *observed* item from its preceding history.
-At no time does this module read RecBole's unknown POS_ITEM_ID.
-Analytical first-order gradients match the cross-entropy and teacher->student KL
-objectives, without building a Torch autograd graph at evaluation time.
+"""RISTA 
 """
 from dataclasses import dataclass
 from typing import Dict, Tuple
