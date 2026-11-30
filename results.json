@@ -1,0 +1,147 @@
+[
+  {
+    "seed": 2022,
+    "settings": {
+      "window": 3,
+      "min_stable": 3,
+      "shift_tau": 0.15,
+      "temperature": 0.1,
+      "tta_lr": 0.03,
+      "tta_steps": 3,
+      "stable_lambda": 0.3,
+      "max_delta_norm": 2.0,
+      "tta_candidates": 0,
+      "candidate_seed": 2022,
+      "min_gate": 0.01
+    },
+    "checkpoint_sha256": "0ad16147c236dfa4e091803377a45640a5a2551583403d7b5a2f96821118dab4",
+    "metrics": {
+      "hit@5": 0.08483563096500531,
+      "ndcg@5": 0.048345181205544,
+      "mrr@5": 0.03640862495581476,
+      "hit@10": 0.15906680805938495,
+      "ndcg@10": 0.07211360854870545,
+      "mrr@10": 0.04608560992442225,
+      "hit@20": 0.24814422057264052,
+      "ndcg@20": 0.09426275145696991,
+      "mrr@20": 0.05196905143300126
+    },
+    "phase": "test"
+  },
+  {
+    "seed": 2023,
+    "settings": {
+      "window": 3,
+      "min_stable": 3,
+      "shift_tau": 0.15,
+      "temperature": 0.1,
+      "tta_lr": 0.03,
+      "tta_steps": 3,
+      "stable_lambda": 0.3,
+      "max_delta_norm": 2.0,
+      "tta_candidates": 0,
+      "candidate_seed": 2023,
+      "min_gate": 0.01
+    },
+    "checkpoint_sha256": "fae1ef5032ddf47944fbb8f4793caf6a57710148d6290cd238c0529afe2396c2",
+    "metrics": {
+      "hit@5": 0.08377518557794274,
+      "ndcg@5": 0.051577971265418715,
+      "mrr@5": 0.04096854012018382,
+      "hit@10": 0.13891834570519618,
+      "ndcg@10": 0.06920505945379,
+      "mrr@10": 0.04811476375633326,
+      "hit@20": 0.25026511134676566,
+      "ndcg@20": 0.09730894830999423,
+      "mrr@20": 0.05579903901962488
+    },
+    "phase": "test"
+  },
+  {
+    "seed": 2024,
+    "settings": {
+      "window": 3,
+      "min_stable": 3,
+      "shift_tau": 0.15,
+      "temperature": 0.1,
+      "tta_lr": 0.03,
+      "tta_steps": 3,
+      "stable_lambda": 0.3,
+      "max_delta_norm": 2.0,
+      "tta_candidates": 0,
+      "candidate_seed": 2024,
+      "min_gate": 0.01
+    },
+    "checkpoint_sha256": "c748d7cff10898dd0291246bd915b24ea394b2e3abcb085fab4cc6041d2f2821",
+    "metrics": {
+      "hit@5": 0.07211028632025451,
+      "ndcg@5": 0.04784884135296416,
+      "mrr@5": 0.03990809473312125,
+      "hit@10": 0.15482502651113467,
+      "ndcg@10": 0.0743304515061098,
+      "mrr@10": 0.05068592300829847,
+      "hit@20": 0.2545068928950159,
+      "ndcg@20": 0.09925770306315605,
+      "mrr@20": 0.057384157203996505
+    },
+    "phase": "test"
+  },
+  {
+    "seed": 2025,
+    "settings": {
+      "window": 3,
+      "min_stable": 3,
+      "shift_tau": 0.15,
+      "temperature": 0.1,
+      "tta_lr": 0.03,
+      "tta_steps": 3,
+      "stable_lambda": 0.3,
+      "max_delta_norm": 2.0,
+      "tta_candidates": 0,
+      "candidate_seed": 2025,
+      "min_gate": 0.01
+    },
+    "checkpoint_sha256": "a603e94db17e8f48f89dddd4467500f1312badbf5ee90f4e4e74dd7dc77f6fd4",
+    "metrics": {
+      "hit@5": 0.0784729586426299,
+      "ndcg@5": 0.04524860683798933,
+      "mrr@5": 0.03439377872039589,
+      "hit@10": 0.13891834570519618,
+      "ndcg@10": 0.06399316556644774,
+      "mrr@10": 0.04166961234829742,
+      "hit@20": 0.24814422057264052,
+      "ndcg@20": 0.09162655164438009,
+      "mrr@20": 0.04925919594087199
+    },
+    "phase": "test"
+  },
+  {
+    "seed": 2026,
+    "settings": {
+      "window": 3,
+      "min_stable": 3,
+      "shift_tau": 0.15,
+      "temperature": 0.1,
+      "tta_lr": 0.03,
+      "tta_steps": 3,
+      "stable_lambda": 0.3,
+      "max_delta_norm": 2.0,
+      "tta_candidates": 0,
+      "candidate_seed": 2026,
+      "min_gate": 0.01
+    },
+    "checkpoint_sha256": "30613f74bc7f53ec28f8b28235e0eba073e0a8ed3c3ae3ca4978ba61426dee8c",
+    "metrics": {
+      "hit@5": 0.0689289501590668,
+      "ndcg@5": 0.0413478986914961,
+      "mrr@5": 0.032449628844114516,
+      "hit@10": 0.13149522799575822,
+      "ndcg@10": 0.06159480006620267,
+      "mrr@10": 0.04081073574710903,
+      "hit@20": 0.21527041357370094,
+      "ndcg@20": 0.08252141093745533,
+      "mrr@20": 0.046426293848886316
+    },
+    "phase": "test"
+  }
+]

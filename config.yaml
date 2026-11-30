@@ -1,0 +1,44 @@
+training:
+  dataset: "ml-100k_t2arec"
+  TIME_FIELD: "timestamp"
+  USER_ID_FIELD: "user_id"
+  ITEM_ID_FIELD: "item_id"
+  load_col: {"inter": ["user_id", "item_id", "timestamp"]}
+  field_separator: "\t"
+  MAX_ITEM_LIST_LENGTH: 50
+  user_inter_num_interval: "[1,inf)"
+  item_inter_num_interval: "[1,inf)"
+  seed: 2022
+  reproducibility: true
+  use_gpu: true
+  gpu_id: 0
+  embedding_size: 64
+  hidden_size: 64
+  learning_rate: 0.001
+  train_batch_size: 256
+  eval_batch_size: 128
+  epochs: 300
+  stopping_step: 20
+  train_neg_sample_args: null
+  eval_args: {"order": "TO", "split": {"LS": "valid_and_test"}, "mode": "full"}
+  metrics: ["Recall", "NDCG", "MRR"]
+  topk: [5, 10, 20]
+  valid_metric: "NDCG@10"
+  metric_decimal_place: 6
+  show_progress: false
+  learner: "adam"
+  save_dataset: false
+  save_dataloaders: false
+rista:
+  window: 3
+  min_stable: 3
+  shift_tau: 0.15
+  temperature: 0.1
+  tta_lr: 0.03
+  tta_steps: 3
+  stable_lambda: 0.3
+  max_delta_norm: 2.0
+  tta_candidates: 0
+  candidate_seed: 2022
+  min_gate: 0.01
+evaluation_batch_size: 64

@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/*
+!data/README.md
+outputs/
+log/
+log_tensorboard/
