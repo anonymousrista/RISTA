@@ -1,16 +1,4 @@
-"""T2ARec-paper-aligned chronological leave-one-out protocol.
 
-Based on T2ARec §5.1: interactions are ordered by user timestamp;
-for each eligible user, train=all but last two, valid=penultimate,
-test=last. This release uses iterative user/item 5-core filtering.
-
-Figure 2 is a *diagnostic*, NOT a different train/valid/test split:
-sort held-out test events by timestamp into four near-equal-count
-segments, keeping equal timestamps in the same segment.
-
-Tie-policy: when a user has multiple events at the same second,
-keep the file's original row order. No fake time or inferred ordering.
-"""
 import argparse
 from collections import Counter, defaultdict
 import csv
