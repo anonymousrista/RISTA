@@ -1,12 +1,4 @@
-"""Leakage-aware held-out evaluation, using only the frozen training vocabulary.
 
-Protocol: each future event can be appended to history *after* its prediction;
-validation history is available during later test because it precedes test.
-Scores are full catalog. T2ARec LOO matches RecBole's sequential full-sort
-evaluation, which excludes padding but does not mask previously seen items.
-Legacy global-time evaluation retains its historical seen-item mask.
-Unknown future items/users are skipped.
-"""
 from collections import defaultdict
 from bisect import bisect_left
 from pathlib import Path
