@@ -1,8 +1,4 @@
-"""Construct a *global timestamp* train/validation/test dataset with frozen train vocab.
 
-Only train.inter is supplied to RecBole. The future CSVs are evaluation-only.
-The train-only fields are deliberately limited to uid, iid and timestamp.
-"""
 import argparse
 import csv
 import hashlib
