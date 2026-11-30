@@ -28,7 +28,6 @@ python main.py prepare
 python main.py evaluate --checkpoint outputs/seed_2022/train/model.pth --output outputs/check_2022
 ```
 
-Change training and adaptation settings in `config.yaml`. `main.py` is the entry point, `rista.py` contains the method, and `utils/` contains data and evaluation helpers. No pretrained weights are distributed. Fresh training may differ across environments.
 
 ##main results
 
